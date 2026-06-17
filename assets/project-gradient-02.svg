@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-label="校园影像项目占位图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#090a0b"/>
+      <stop offset=".52" stop-color="#262015"/>
+      <stop offset="1" stop-color="#10282b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <rect x="154" y="172" width="1092" height="556" fill="none" stroke="#f4f1e8" stroke-opacity=".24" stroke-width="3"/>
+  <path d="M596 342l210 126-210 126z" fill="#78d6d8" fill-opacity=".78"/>
+  <g fill="#f4f1e8">
+    <text x="154" y="804" font-family="Arial, sans-serif" font-size="50" font-weight="700">CAMPUS VIDEO</text>
+    <text x="154" y="858" font-family="Arial, sans-serif" font-size="22" fill-opacity=".62">SHOOTING / EDITING / PROMOTION</text>
+  </g>
+</svg>
